@@ -1,0 +1,231 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+    "vcs": {
+        "enabled": true,
+        "clientKind": "git",
+        "useIgnoreFile": true
+    },
+    "files": {
+        "ignoreUnknown": true,
+        "includes": ["**/src/**", "**/tests/**", "**/scripts/**"]
+    },
+    "assist": {
+        "enabled": true,
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    },
+    "formatter": {
+        "enabled": true,
+        "formatWithErrors": false,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 120,
+        "lineEnding": "lf"
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "single",
+            "jsxQuoteStyle": "double",
+            "semicolons": "always",
+            "arrowParentheses": "always",
+            "bracketSpacing": true,
+            "trailingCommas": "all"
+        }
+    },
+    "linter": {
+        "enabled": true,
+        "domains": {
+            "react": "all",
+            "project": "recommended"
+        },
+        "rules": {
+            "preset": "recommended",
+            "style": {
+                "noDefaultExport": "error",
+                "useBlockStatements": "error",
+                "noUselessElse": "error",
+                "useConsistentArrayType": {
+                    "level": "warn",
+                    "options": { "syntax": "shorthand" }
+                },
+                "useNamingConvention": {
+                    "level": "error",
+                    "options": {
+                        "strictCase": false,
+                        "requireAscii": true,
+                        "conventions": [
+                            {
+                                "selector": { "kind": "const", "scope": "global" },
+                                "formats": ["CONSTANT_CASE", "PascalCase"]
+                            },
+                            {
+                                "selector": { "kind": "typeLike" },
+                                "formats": ["PascalCase"]
+                            },
+                            {
+                                "selector": { "kind": "enumMember" },
+                                "formats": ["PascalCase"]
+                            },
+                            {
+                                "selector": { "kind": "typeParameter" },
+                                "formats": ["PascalCase"],
+                                "match": "T[A-Z][a-zA-Z0-9]*"
+                            },
+                            {
+                                "selector": { "kind": "function" },
+                                "formats": ["camelCase", "PascalCase"]
+                            },
+                            {
+                                "selector": { "kind": "classMember" },
+                                "formats": ["camelCase", "CONSTANT_CASE"],
+                                "match": "_?(.+?)\\$?"
+                            },
+                            {
+                                "selector": { "kind": "variable" },
+                                "formats": ["camelCase", "PascalCase"]
+                            },
+                            {
+                                "selector": { "kind": "objectLiteralProperty" },
+                                "match": "[a-zA-Z][A-Za-z0-9]*",
+                                "formats": ["camelCase", "snake_case"]
+                            },
+                            {
+                                "selector": { "kind": "objectLiteralProperty" },
+                                "match": "__html",
+                                "formats": ["camelCase"]
+                            }
+                        ]
+                    }
+                },
+                "noNonNullAssertion": "warn",
+                "useSelfClosingElements": "error",
+                "useFilenamingConvention": {
+                    "level": "error",
+                    "options": { "filenameCases": ["PascalCase", "camelCase"] }
+                },
+                "useImportType": "error",
+                "useExportType": "error",
+                "useForOf": "error",
+                "useShorthandFunctionType": "error",
+                "useTemplate": "error",
+                "noInferrableTypes": "error",
+                "noNamespace": "error",
+                "useConsistentMemberAccessibility": {
+                    "level": "error",
+                    "options": {
+                        "accessibility": "explicit"
+                    }
+                },
+                "noCommonJs": "error"
+            },
+            "complexity": {
+                "noExcessiveCognitiveComplexity": {
+                    "level": "warn",
+                    "options": { "maxAllowedComplexity": 15 }
+                },
+                "noStaticOnlyClass": "off",
+                "useArrowFunction": "off",
+                "noBannedTypes": "warn",
+                "noForEach": "warn",
+                "noUselessStringConcat": "error",
+                "noUselessUndefinedInitialization": "error",
+                "noVoid": "off",
+                "useLiteralKeys": "error",
+                "useOptionalChain": "error"
+            },
+            "security": {
+                "noDangerouslySetInnerHtml": "off"
+            },
+            "suspicious": {
+                "noConsole": {
+                    "level": "error",
+                    "options": { "allow": ["warn", "error"] }
+                },
+                "noExplicitAny": "error",
+                "noArrayIndexKey": "warn",
+                "noEmptyBlockStatements": "warn",
+                "noShadowRestrictedNames": "warn",
+                "useIterableCallbackReturn": "warn",
+                "noDoubleEquals": "error",
+                "noConfusingVoidType": "error",
+                "noLeakedRender": "error",
+                "noUnknownAttribute": "warn"
+            },
+            "correctness": {
+                "useUniqueElementIds": "off",
+                "noUnusedVariables": "error",
+                "noUnusedImports": "error",
+                "noUnusedPrivateClassMembers": "error",
+                "noEmptyPattern": "warn",
+                "useExhaustiveDependencies": "error",
+                "useHookAtTopLevel": "error",
+                "noInvalidUseBeforeDeclaration": "error",
+                "noReactPropAssignments": "error"
+            },
+            "performance": {
+                "noAccumulatingSpread": "warn",
+                "noJsxPropsBind": "off"
+            },
+            "nursery": {
+                "noFloatingPromises": "warn",
+                "noMeaninglessVoidOperator": "error"
+            }
+        }
+    },
+    "overrides": [
+        {
+            "includes": ["**/*.config.js", "**/*.config.ts"],
+            "linter": {
+                "rules": {
+                    "style": {
+                        "noDefaultExport": "off",
+                        "useFilenamingConvention": "off"
+                    }
+                }
+            }
+        },
+        {
+            "includes": ["**/src/data/**", "**/src/config-agenda.ts", "**/src/vite-env.d.ts"],
+            "linter": {
+                "rules": {
+                    "style": { "useNamingConvention": "off", "useFilenamingConvention": "off" }
+                }
+            }
+        },
+        {
+            "includes": ["**/src/i18n.ts", "**/src/main.tsx"],
+            "linter": {
+                "rules": {
+                    "style": { "useNamingConvention": "off" }
+                }
+            }
+        },
+        {
+            "includes": ["**/src/Gigs.tsx"],
+            "linter": {
+                "rules": {
+                    "style": { "useNamingConvention": "off" }
+                }
+            }
+        },
+        {
+            "includes": ["**/tests/**"],
+            "linter": {
+                "rules": {
+                    "style": { "useNamingConvention": "off" }
+                }
+            }
+        },
+        {
+            "includes": ["**/scripts/**"],
+            "linter": {
+                "rules": {
+                    "suspicious": { "noConsole": "off" }
+                }
+            }
+        }
+    ]
+}

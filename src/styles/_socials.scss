@@ -1,58 +1,58 @@
 // ——— Réseaux ———
 .socials {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
 }
 
 .social {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 48px;
-  min-height: 240px;
-  padding: 28px;
-  border: 1.5px solid var(--fg);
-  text-decoration: none;
-  transition: border-color 0.2s ease;
-
-  > span {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-  }
+    justify-content: space-between;
+    gap: 48px;
+    min-height: 240px;
+    padding: 28px;
+    border: 1.5px solid var(--fg);
+    text-decoration: none;
+    transition: border-color 0.2s ease;
 
-  &__name {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 27px;
-    line-height: 1;
-    text-transform: uppercase;
-  }
+    > span {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
 
-  &__desc {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    color: var(--muted);
-  }
+    &__name {
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: 27px;
+        line-height: 1;
+        text-transform: uppercase;
+    }
 
-  &:hover {
-    border-color: var(--accent);
-  }
-
-  &--featured {
-    border-color: transparent;
-    background: var(--accent-fill);
-    color: var(--bg);
+    &__desc {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--muted);
+    }
 
     &:hover {
-      color: var(--bg);
-      background: var(--fg);
-      border-color: var(--fg);
+        border-color: var(--accent);
     }
 
-    .social__desc {
-      color: var(--bg);
+    &--featured {
+        border-color: transparent;
+        background: var(--accent-fill);
+        color: var(--bg);
+
+        &:hover {
+            color: var(--bg);
+            background: var(--fg);
+            border-color: var(--fg);
+        }
+
+        .social__desc {
+            color: var(--bg);
+        }
     }
-  }
 }

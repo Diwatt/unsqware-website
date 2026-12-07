@@ -5,115 +5,117 @@
 // ————————————————————————————————————————————————
 
 :root {
-  --bg: #15191c; // gris-bleu nuit (fond principal)
-  --bg-2: #1e2428; // cartes, encadrés
-  --line: #2c3338; // filets
-  --line-2: #46505a; // bordures marquées
-  --fg: #e8e8e6; // texte principal
-  --muted: #9ea3a6; // texte secondaire, étiquettes
-  --soft: #c9cdcf; // texte courant sur fond sombre
-  --accent: #d69a4c; // ocre : liens, CTA, étiquettes mono
-  --teal: #5b8fa3; // bleu canard : accent secondaire, écho du logo carré
-  --header: rgba(21, 25, 28, 0.92);
-  // Aplat ocre peint par une tuile SVG de 10 px non étirée : le mode sombre forcé de Samsung Internet
-  // assombrit les couleurs CSS en rouge brique mais laisse presque intactes les petites images.
-  --accent-fill: var(--accent)
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23d69a4c'/%3E%3C/svg%3E");
+    --bg: #15191c; // gris-bleu nuit (fond principal)
+    --bg-2: #1e2428; // cartes, encadrés
+    --line: #2c3338; // filets
+    --line-2: #46505a; // bordures marquées
+    --fg: #e8e8e6; // texte principal
+    --muted: #9ea3a6; // texte secondaire, étiquettes
+    --soft: #c9cdcf; // texte courant sur fond sombre
+    --accent: #d69a4c; // ocre : liens, CTA, étiquettes mono
+    --teal: #5b8fa3; // bleu canard : accent secondaire, écho du logo carré
+    --header: rgba(21, 25, 28, 0.92);
+    // Aplat ocre peint par une tuile SVG de 10 px non étirée : le mode sombre forcé de Samsung Internet
+    // assombrit les couleurs CSS en rouge brique mais laisse presque intactes les petites images.
+    --accent-fill: var(--accent)
+    url(
+        "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23d69a4c'/%3E%3C/svg%3E"
+    );
 
-  --font-display: "Big Shoulders Display", sans-serif;
-  --font-body: "Instrument Sans", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+    --font-display: "Big Shoulders Display", sans-serif;
+    --font-body: "Instrument Sans", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
 
-  --gutter: clamp(16px, 4vw, 56px);
+    --gutter: clamp(16px, 4vw, 56px);
 
-  // Page déjà sombre : les navigateurs à mode sombre forcé ne doivent pas en recalculer les couleurs.
-  color-scheme: dark;
+    // Page déjà sombre : les navigateurs à mode sombre forcé ne doivent pas en recalculer les couleurs.
+    color-scheme: dark;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 body {
-  background: var(--bg);
-  color: var(--fg);
-  font-family: var(--font-body);
-  font-size: 17px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
 }
 
 a {
-  color: inherit;
-  &:hover {
-    color: var(--accent);
-  }
+    color: inherit;
+    &:hover {
+        color: var(--accent);
+    }
 }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--bg);
+    background: var(--accent);
+    color: var(--bg);
 }
 
 // Compense le menu collant quand on saute vers une ancre
 section[id] {
-  scroll-margin-top: 72px;
+    scroll-margin-top: 72px;
 }
 
 .container {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding-inline: var(--gutter);
+    max-width: 1320px;
+    margin: 0 auto;
+    padding-inline: var(--gutter);
 }
 
 .mono-label {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 .mono-link {
-  @extend .mono-label;
-  display: inline-block;
-  padding: 12px 0;
-  transition: transform 0.2s ease;
+    @extend .mono-label;
+    display: inline-block;
+    padding: 12px 0;
+    transition: transform 0.2s ease;
 
-  &:hover {
-    transform: rotate(-1deg);
-  }
+    &:hover {
+        transform: rotate(-1deg);
+    }
 }
 
 .h2 {
-  position: relative;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(42px, 5vw, 72px);
-  line-height: 0.88;
-  text-transform: uppercase;
+    position: relative;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(42px, 5vw, 72px);
+    line-height: 0.88;
+    text-transform: uppercase;
 }
 
 .section {
-  padding-block: 128px 112px;
+    padding-block: 128px 112px;
 }
 
 .section__head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  margin-bottom: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 48px;
 }

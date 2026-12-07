@@ -1,37 +1,35 @@
-import { useEffect } from "react";
-import { useTranslation } from "react-i18next";
-import { Navbar } from "./Navbar";
-import { Footer } from "./Footer";
-import { Hero } from "./Hero";
-import { About } from "./About";
-import { Music } from "./Music";
-import { Gigs } from "./Gigs";
-import { Socials } from "./Socials";
-import { Contact } from "./Contact";
+import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { About } from './About';
+import { Contact } from './Contact';
+import { Footer } from './Footer';
+import { Gigs } from './Gigs';
+import { Hero } from './Hero';
+import { Music } from './Music';
+import { Navbar } from './Navbar';
+import { Socials } from './Socials';
 
-import "./App.scss";
+import './App.scss';
 
-function App() {
-  const { i18n } = useTranslation();
+export function App() {
+    const { i18n } = useTranslation();
 
-  useEffect(() => {
-    document.documentElement.lang = i18n.resolvedLanguage ?? "fr";
-  }, [i18n.resolvedLanguage]);
+    useEffect(() => {
+        document.documentElement.lang = i18n.resolvedLanguage ?? 'fr';
+    }, [i18n.resolvedLanguage]);
 
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Music />
-        <Gigs />
-        <Socials />
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  );
+    return (
+        <>
+            <Navbar />
+            <main>
+                <Hero />
+                <About />
+                <Music />
+                <Gigs />
+                <Socials />
+                <Contact />
+            </main>
+            <Footer />
+        </>
+    );
 }
-
-export default App;

@@ -1,0 +1,8 @@
+id: no-rust-into-conversion
+valid:
+  - "const chunks = raw.splitIntoChunks();"
+  - "const frames = reader.intoFrames();"
+invalid:
+  - "class GraphBuilder { public intoGraph(): Graph { return new Graph(); } }"
+  - "function intoChunks(pcm: Float32Array): Chunk[] { return []; }"
+  - "const intoPhrases = (pcm: Float32Array): Phrase[] => [];"

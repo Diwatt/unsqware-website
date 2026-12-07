@@ -1,0 +1,7 @@
+id: no-rust-try-conversion
+valid:
+  - "const decoded = codec.tryDecode(frame);"
+invalid:
+  - "class Parser { public tryParse(line: string): Duration | null { return null; } }"
+  - "function tryParseDuration(line: string): number { return 0; }"
+  - "const tryDecode = (frame: Frame): Sample | null => null;"

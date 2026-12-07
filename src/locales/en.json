@@ -1,80 +1,79 @@
 {
-  "nav": {
-    "band": "The band",
-    "music": "Releases",
-    "live": "Shows",
-    "socials": "Socials",
-    "contact": "Contact us",
-    "main": "Main navigation",
-    "language": "Language",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu"
-  },
-  "hero": {
-    "kicker": "Prog jazz — Nantes",
-    "ep": "Debut EP — early 2027",
-    "lede": "At the crossroads of modern jazz, rock and progressive music, UNSQWARE shapes a distinctive instrumental world blending electric textures, organic grooves and soaring improvisations.",
-    "ctaContact": "Book UNSQWARE",
-    "ctaTotem": "Watch the Totem Live Session",
-    "follow": "Follow us",
-    "photoAlt": "The four members of UNSQWARE in front of a wall painted with black and white stripes"
-  },
-  "band": {
-    "tag": "The band",
-    "title": "A square that bends",
-    "intro": "At the crossroads of modern jazz, rock and progressive music, UNSQWARE shapes a distinctive instrumental world where electric textures meet organic grooves and soaring improvisations. Formed in Nantes in 2022, the quartet explores contrasts, plays with tension and dynamics, and builds music that is as immersive as it is unpredictable.",
-    "p1": "Driven by solid musical experience and a shared urge to push boundaries, the band has developed a sound that is powerful, subtle and cinematic all at once. In the vein of Aaron Parks, Snarky Puppy and The Cinematic Orchestra, UNSQWARE moves between finely crafted compositions, incisive rhythms and free-flowing passages. Each piece opens a new space for exploration, where writing and improvisation intertwine to make room for the unexpected.",
-    "p2": "The project began when Florian Roy (bass, double bass) and Charles Demay (drums) came together around a shared wish: to create original music rooted in an open, borderless contemporary jazz. Fabien Maurin (guitar), trained at CIM in Paris, then broadened the band's sound with a new melodic dimension and wider arranging possibilities. Victor Pavel (piano, keys) finally completed the quartet, giving this musical identity its full scope.",
-    "photoAlt": "The four members of UNSQWARE in front of a graffiti wall: Fabien Maurin, Victor Pavel, Charles Demay and Florian Roy",
-    "leftToRight": "From left to right",
-    "influences": "Influences"
-  },
-  "photos": {
-    "graffBanner": "The four members of UNSQWARE in front of a blue mural",
-    "playBass": "UNSQWARE's bass player in the studio, wearing headphones",
-    "playGuitar": "UNSQWARE's guitarist on stage in blue smoke",
-    "playStage": "UNSQWARE live: drums, guitar and bass under the stage lights"
-  },
-  "music": {
-    "tag": "Releases",
-    "title": "Totem Live Session",
-    "totemText": "In this live session released in 2025, the band's aesthetic comes into focus as it leans further into its rock and progressive side. The project builds a strong visual concept around its name: a square that bends, transforms and escapes its own geometry. A metaphor for its music, which likes to step outside the frame and blur the lines.",
-    "totemPlace": "Recorded at La Maison du Son, Port-Saint-Père — September 2025",
-    "play": "Play video",
-    "epKicker": "Coming out · early 2027",
-    "epTitle": "Debut EP",
-    "epText": "Recorded with Franck Martin in Rennes (Ezurlie Magic Studio, producer of Namas).",
-    "evoliKicker": "Studio · Batiskaf, 2024",
-    "evoliText": "A balance between the rigour of jazz and the raw power of a rock aesthetic. Available on all platforms.",
-    "artistPage": "Artist page"
-  },
-  "live": {
-    "tag": "Shows",
-    "title": "Upcoming",
-    "empty": "New dates coming soon.",
-    "pastLabel": "Past",
-    "agendaTitle": "2026"
-  },
-  "socials": {
-    "tag": "Socials",
-    "title": "Follow the quartet",
-    "instagram": "@unsqware · clips, backstage, dates",
-    "youtube": "@unsqware · live sessions, studio",
-    "facebook": "unsqwaremusique · show announcements"
-  },
-  "contact": {
-    "tag": "Contact us",
-    "title": "Book UNSQWARE",
-    "text": "Gigs, festivals, press: write to us.",
-    "copy": "Copy address",
-    "copied": "Address copied ✓",
-    "email": "Email",
-    "formatsTitle": "Formats",
-    "formatsText": "30-min set (showcase) · 45 min to 1 h · 2 × 45 min. Tech rider and stage plot on request.",
-    "press": "Press & media",
-    "interview": "Request an interview →",
-    "kit": "Press kit · EPK 2027",
-    "download": "Download the EPK ↓",
-    "pressSubject": "UNSQWARE press"
-  }
+    "nav": {
+        "band": "The band",
+        "music": "Releases",
+        "live": "Shows",
+        "socials": "Socials",
+        "contact": "Contact us",
+        "main": "Main navigation",
+        "language": "Language",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu"
+    },
+    "hero": {
+        "kicker": "Prog jazz — Nantes",
+        "ep": "Debut EP — early 2027",
+        "lede": "At the crossroads of modern jazz, rock and progressive music, UNSQWARE shapes a distinctive instrumental world blending electric textures, organic grooves and soaring improvisations.",
+        "ctaContact": "Book UNSQWARE",
+        "ctaTotem": "Watch the Totem Live Session",
+        "follow": "Follow us",
+        "photoAlt": "The four members of UNSQWARE in front of a wall painted with black and white stripes"
+    },
+    "band": {
+        "tag": "The band",
+        "title": "A square that bends",
+        "intro": "At the crossroads of modern jazz, rock and progressive music, UNSQWARE shapes a distinctive instrumental world where electric textures meet organic grooves and soaring improvisations. Formed in Nantes in 2022, the quartet explores contrasts, plays with tension and dynamics, and builds music that is as immersive as it is unpredictable.",
+        "p1": "Driven by solid musical experience and a shared urge to push boundaries, the band has developed a sound that is powerful, subtle and cinematic all at once. In the vein of Aaron Parks, Snarky Puppy and The Cinematic Orchestra, UNSQWARE moves between finely crafted compositions, incisive rhythms and free-flowing passages. Each piece opens a new space for exploration, where writing and improvisation intertwine to make room for the unexpected.",
+        "p2": "The project began when Florian Roy (bass, double bass) and Charles Demay (drums) came together around a shared wish: to create original music rooted in an open, borderless contemporary jazz. Fabien Maurin (guitar), trained at CIM in Paris, then broadened the band's sound with a new melodic dimension and wider arranging possibilities. Victor Pavel (piano, keys) finally completed the quartet, giving this musical identity its full scope.",
+        "photoAlt": "The four members of UNSQWARE in front of a graffiti wall: Fabien Maurin, Victor Pavel, Charles Demay and Florian Roy",
+        "leftToRight": "From left to right",
+        "influences": "Influences"
+    },
+    "photos": {
+        "graffBanner": "The four members of UNSQWARE in front of a blue mural",
+        "playBass": "UNSQWARE's bass player in the studio, wearing headphones",
+        "playGuitar": "UNSQWARE's guitarist on stage in blue smoke",
+        "playStage": "UNSQWARE live: drums, guitar and bass under the stage lights"
+    },
+    "music": {
+        "tag": "Releases",
+        "title": "Totem Live Session",
+        "totemText": "In this live session released in 2025, the band's aesthetic comes into focus as it leans further into its rock and progressive side. The project builds a strong visual concept around its name: a square that bends, transforms and escapes its own geometry. A metaphor for its music, which likes to step outside the frame and blur the lines.",
+        "totemPlace": "Recorded at La Maison du Son, Port-Saint-Père — September 2025",
+        "play": "Play video",
+        "epKicker": "Coming out · early 2027",
+        "epTitle": "Debut EP",
+        "epText": "Recorded with Franck Martin in Rennes (Ezurlie Magic Studio, producer of Namas).",
+        "evoliKicker": "Studio · Batiskaf, 2024",
+        "evoliText": "A balance between the rigour of jazz and the raw power of a rock aesthetic. Available on all platforms.",
+        "artistPage": "Artist page"
+    },
+    "live": {
+        "tag": "Shows",
+        "title": "Upcoming",
+        "empty": "New dates coming soon.",
+        "pastLabel": "Past"
+    },
+    "socials": {
+        "tag": "Socials",
+        "title": "Follow the quartet",
+        "instagram": "@unsqware · clips, backstage, dates",
+        "youtube": "@unsqware · live sessions, studio",
+        "facebook": "unsqwaremusique · show announcements"
+    },
+    "contact": {
+        "tag": "Contact us",
+        "title": "Book UNSQWARE",
+        "text": "Gigs, festivals, press: write to us.",
+        "copy": "Copy address",
+        "copied": "Address copied ✓",
+        "email": "Email",
+        "formatsTitle": "Formats",
+        "formatsText": "30-min set (showcase) · 45 min to 1 h · 2 × 45 min. Tech rider and stage plot on request.",
+        "press": "Press & media",
+        "interview": "Request an interview →",
+        "kit": "Press kit · EPK 2027",
+        "download": "Download the EPK ↓",
+        "pressSubject": "UNSQWARE press"
+    }
 }

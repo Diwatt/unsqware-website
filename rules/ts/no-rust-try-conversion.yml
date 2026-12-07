@@ -1,0 +1,39 @@
+id: no-rust-try-conversion
+language: TSX
+severity: error
+message: "Symfony style: try* is a Rust idiom - throw a domain Exception or use an is*/has* predicate"
+files:
+  - "src/**"
+  - "app/**"
+ignores:
+  - "src/Api/generated/**"
+rule:
+  any:
+    - kind: method_definition
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: abstract_method_signature
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: method_signature
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: property_signature
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: public_field_definition
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: function_declaration
+      has:
+        field: name
+        regex: "^try[A-Z]"
+    - kind: variable_declarator
+      has:
+        field: name
+        regex: "^try[A-Z]"

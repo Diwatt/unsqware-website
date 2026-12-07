@@ -25,14 +25,14 @@
 //  (raw payload in data/dates-demo.ts).
 
 export const agenda = {
-  // Google Calendar ID: in calendar.google.com → calendar settings
-  // → "Integrate calendar" → "Calendar ID".
-  calendarId: import.meta.env.VITE_CALENDAR_ID ?? "",
+    // Google Calendar ID: in calendar.google.com → calendar settings
+    // → "Integrate calendar" → "Calendar ID".
+    calendarId: import.meta.env.VITE_CALENDAR_ID ?? '',
 
-  // Google API key (console.cloud.google.com → APIs & Services → Credentials),
-  // restricted to the Calendar API + the site's referrers.
-  apiKey: import.meta.env.VITE_CALENDAR_API_KEY ?? "",
+    // Google API key (console.cloud.google.com → APIs & Services → Credentials),
+    // restricted to the Calendar API + the site's referrers.
+    apiKey: import.meta.env.VITE_CALENDAR_API_KEY ?? '',
 
-  // Marker for events to display on the site (title prefix).
-  tag: "[GIG]",
+    // Marker for events to display on the site (title prefix).
+    tag: '[GIG]',
 };

@@ -1,126 +1,129 @@
 // ——— Contact (page 6 de l'EPK) ———
 .contact {
-  // Photo de groupe en bandeau pleine largeur, au-dessus de l'appel à faire jouer le groupe.
-  // Cadrage haut : les têtes restent entières.
-  &__banner {
-    width: 100%;
-    // La hauteur suit la largeur (32vw) : sur grand écran, le cadrage garde les visages entiers.
-    height: clamp(240px, 32vw, 820px);
-    object-fit: cover;
-    object-position: 50% 10%;
-  }
+    // Photo de groupe en bandeau pleine largeur, au-dessus de l'appel à faire jouer le groupe.
+    // Cadrage haut : les têtes restent entières.
+    &__banner {
+        width: 100%;
+        // La hauteur suit la largeur (32vw) : sur grand écran, le cadrage garde les visages entiers.
+        height: clamp(240px, 32vw, 820px);
+        object-fit: cover;
+        object-position: 50% 10%;
+    }
 
-  &__text {
-    margin-top: 24px;
-    font-size: clamp(20px, 2vw, 26px);
-    line-height: 1.4;
-  }
+    &__text {
+        margin-top: 24px;
+        font-size: clamp(20px, 2vw, 26px);
+        line-height: 1.4;
+    }
 
-  &__body {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 32px 56px;
-    margin-top: 40px;
-  }
+    &__body {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 32px 56px;
+        margin-top: 40px;
+    }
 
-  // Lignes « étiquette → valeur », comme la fiche contact de l'EPK.
-  &__rows {
-    flex: 1.4 1 480px;
-    min-width: 0;
-    border-top: 1px solid var(--line);
+    // Lignes « étiquette → valeur », comme la fiche contact de l'EPK.
+    &__rows {
+        flex: 1.4 1 480px;
+        min-width: 0;
+        border-top: 1px solid var(--line);
 
-    li {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px 24px;
-      padding: 14px 0;
-      border-bottom: 1px solid var(--line);
+        li {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 24px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
 
-      > .mono-label {
-        color: var(--muted);
-      }
+            > .mono-label {
+                color: var(--muted);
+            }
 
-      a {
-        color: var(--accent);
-        text-decoration: none;
-        overflow-wrap: anywhere;
+            a {
+                color: var(--accent);
+                text-decoration: none;
+                overflow-wrap: anywhere;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+
+    &__email {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 20px;
+    }
+
+    &__copy {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 14px;
+        border: 1px solid var(--line-2);
+        background: none;
+        color: var(--fg);
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transform: rotate(-1deg) skewX(-2deg);
+        transition:
+            border-color 0.2s,
+            color 0.2s,
+            transform 0.2s;
 
         &:hover {
-          text-decoration: underline;
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: rotate(0deg) skewX(0deg);
         }
-      }
     }
-  }
 
-  &__email {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 20px;
-  }
-
-  &__copy {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
-    border: 1px solid var(--line-2);
-    background: none;
-    color: var(--fg);
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-    transform: rotate(-1deg) skewX(-2deg);
-    transition: border-color 0.2s, color 0.2s, transform 0.2s;
-
-    &:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      transform: rotate(0deg) skewX(0deg);
+    &__formats {
+        flex: 1 1 300px;
+        min-width: 0;
     }
-  }
 
-  &__formats {
-    flex: 1 1 300px;
-    min-width: 0;
-  }
+    &__links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        column-gap: 32px;
+        margin-top: 72px;
 
-  &__links {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    column-gap: 32px;
-    margin-top: 72px;
+        a {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 24px 0;
+            border-top: 1px solid var(--line-2);
+            border-bottom: 1px solid var(--line-2);
+            text-decoration: none;
+            transition: transform 0.2s ease;
 
-    a {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      padding: 24px 0;
-      border-top: 1px solid var(--line-2);
-      border-bottom: 1px solid var(--line-2);
-      text-decoration: none;
-      transition: transform 0.2s ease;
+            .mono-label {
+                color: var(--accent);
+            }
 
-      .mono-label {
-        color: var(--accent);
-      }
-
-      &:hover {
-        transform: rotate(-1deg);
-      }
+            &:hover {
+                transform: rotate(-1deg);
+            }
+        }
     }
-  }
 
-  &__link-title {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 26px;
-    line-height: 1;
-    text-transform: uppercase;
-  }
+    &__link-title {
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: 26px;
+        line-height: 1;
+        text-transform: uppercase;
+    }
 }
