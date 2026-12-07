@@ -15,9 +15,10 @@ export class GoogleAgendaClient {
             key: this.config.apiKey,
             singleEvents: 'true',
             orderBy: 'startTime',
-            // Wide enough for the whole year window (past gigs included) not to
-            // drop the future ones.
-            maxResults: '50',
+            // The year window is filled with the weekly rehearsals before the gigs:
+            // without the API max, the late-year gigs fall past the cutoff and are
+            // silently dropped.
+            maxResults: "2500",
             timeMin: GoogleAgendaClient.startOfYear(now),
         });
         return `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(this.config.calendarId)}/events?${params}`;

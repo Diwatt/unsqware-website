@@ -19,7 +19,7 @@ describe('GoogleAgendaClient.buildEventsUrl', () => {
         const newYear = new Date(2026, 0, 1).toISOString();
         expect(url).toBe(
             'https://www.googleapis.com/calendar/v3/calendars/abc%40group.calendar.google.com/events' +
-                `?key=KEY123&singleEvents=true&orderBy=startTime&maxResults=50&timeMin=${encodeURIComponent(newYear)}`,
+                `?key=KEY123&singleEvents=true&orderBy=startTime&maxResults=2500&timeMin=${encodeURIComponent(newYear)}`,
         );
     });
 });

@@ -18,7 +18,6 @@ export const agenda2026 = [
     { date: '2026-07-25', venue: 'Côté Plage', city: 'Saint-Jean-de-Monts' },
     { date: '2026-07-31', venue: 'Le Refuge', city: 'Pont-Caffino' },
     { date: '2026-08-28', venue: "Suzette Bistro, Rendez-vous de l'Erdre", city: 'Nantes' },
-    { date: '2026-09-17', venue: 'Prog Night, La Carrière', city: 'Nantes' },
-    { date: '2026-09-19', venue: "Guinguette de l'Éperon", city: 'Ancenis' },
-    { date: '2026-11-12', venue: 'Brewklyn', city: 'Rennes' },
-];
+    { date: "2026-09-17", venue: "Prog Night, La Carrière", city: "Nantes" },
+    { date: "2026-09-19", venue: "Guinguette de l'Éperon", city: "Ancenis" },
+  ];

@@ -81,14 +81,14 @@ describe('Gigs', () => {
         vi.setSystemTime('2026-12-20T12:00:00');
         stubFetch({ items: agendaItems });
         await renderFr(<Gigs />);
-        await screen.findByText('Brewklyn (Rennes)');
+        await screen.findByText('Le Brewklyn (Rennes)');
 
         const pastBlock = document.querySelector('.live__block--past');
         const lines = [...(pastBlock?.querySelectorAll('li span') ?? [])].map((span) =>
             span.textContent?.replace(/\s+/g, ' ').trim(),
         );
-        // Chez Maurice comes from the calendar, Brewklyn stays listed once:
-        // the hand entry wins over the same calendar gig.
+        // Both past gigs come from the calendar: the hand list only keeps
+        // the gigs played before the running year.
         expect(lines).toContain('Chez Maurice (Nantes)');
         expect(lines.filter((line) => line?.includes('Brewklyn'))).toHaveLength(1);
         expect(lines.some((line) => line?.includes('Wattignies'))).toBe(true);
@@ -173,7 +173,7 @@ describe('Gigs', () => {
 
         expect(screen.getByRole('heading', { name: '2026' })).toBeDefined();
         expect(document.querySelector('.live__block--past .live__label')?.textContent).toBe('Passé');
-        expect(document.querySelectorAll('.agenda li')).toHaveLength(11);
+        expect(document.querySelectorAll('.agenda li')).toHaveLength(10);
         expect(screen.queryByText(/Chez Maurice/)).toBeNull();
         expect(screen.getByText('06/02/26')).toBeDefined();
         expect(screen.getByText('Prog Night, La Carrière (Nantes)')).toBeDefined();
