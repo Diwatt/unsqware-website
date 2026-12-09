@@ -20,7 +20,7 @@ Quand les retours du groupe sur le site et l'EPK divergent, les retours sur le s
 | **Nous contacter** (`#contact`) | photo devant la fresque bleue · « Programmer UNSQWARE » · email (copiable) · booking accompagné par Kultur Booking (lien vers sa page) · formats de set · presse · téléchargement de l'EPK — EPK p. 7 |
 
 Le titre de l'onglet est **« UNSQWARE - Jazz Prog »** (FR et EN). Le favicon est le logo complet « unsqware JAZZ. PROG. », noir sur fond blanc.
-Sur le site, le logo apparaît en version claire (traits blanc cassé, bandeau « JAZZ. PROG. » ocre) : recadré sur « unsqware » dans la barre du haut (`public/images/logo-unsqware-clair-barre.png`), complet dans le pied de page (`public/images/logo-unsqware-clair.png`).
+Dans la barre du haut, le logo est animé : le mot « unsqware » (sans « JAZZ. PROG. », `public/images/logo-unsqware-mot.png`) devant un cube 3D dessiné au trait, comme sur le logo, qui tourne de façon pseudo-aléatoire quand on fait défiler la page (immobile si le visiteur a demandé moins d'animations ; réglages dans `src/services/CubeTumble.ts`). Le pied de page garde le logo d'origine, fixe, en version claire avec le bandeau « JAZZ. PROG. » ocre (`public/images/logo-unsqware-clair.png`).
 
 ## Où modifier quoi (sans compétences techniques)
 

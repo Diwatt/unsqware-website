@@ -144,3 +144,12 @@
         color: var(--tag-ink);
     }
 }
+
+// Logo animé : traits du cube en blanc cassé, contour des lettres couleur du fond pour que le cube s'arrête avant elles.
+.logo-cube__strokes {
+    fill: var(--fg);
+}
+
+.logo-cube__halo {
+    flood-color: var(--bg);
+}

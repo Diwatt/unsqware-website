@@ -90,11 +90,11 @@
     align-items: center;
     text-decoration: none;
 
-    // Logo du groupe recadré sur « unsqware » et « JAZZ. PROG. » : le logo carré complet serait illisible à cette taille.
-    img {
+    // Le logo occupe toute la hauteur de la barre (il absorbe son padding) : plus de place pour voir le cube tourner.
+    margin-block: -14px;
+
+    svg {
         display: block;
-        width: auto;
-        height: 40px;
     }
 }
 

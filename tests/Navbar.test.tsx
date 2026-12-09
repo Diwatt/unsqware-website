@@ -29,14 +29,14 @@ describe('Navbar', () => {
         expect(screen.getByRole('link', { name: 'UNSQWARE' }).getAttribute('class')).toBe('logo');
     });
 
-    it("uses the band's logo instead of the morphing square", async () => {
+    it('shows the animated logo framed on the word', async () => {
         stubIntersectionObserver();
         stubMatchMedia();
         await renderFr(<Navbar />);
 
         const logo = screen.getByRole('img', { name: 'UNSQWARE' });
-        expect(logo.getAttribute('src')).toBe('/images/logo-unsqware-clair-barre.png');
-        expect(document.querySelector('.logo svg')).toBeNull();
+        expect(logo.getAttribute('viewBox')).toBe('-120 344 2108 1375');
+        expect(logo.querySelectorAll('polygon')).toHaveLength(12);
     });
 
     it('opens and closes the mobile menu', async () => {
