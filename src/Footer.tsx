@@ -4,6 +4,14 @@ export function Footer() {
     return (
         <footer className="footer">
             <div className="footer__inner container">
+                <img
+                    className="footer__logo"
+                    src="/images/logo-unsqware-clair.png"
+                    alt="UNSQWARE — Jazz. Prog."
+                    width={512}
+                    height={434}
+                    loading="lazy"
+                />
                 <span>© {new Date().getFullYear()} UNSQWARE — Nantes</span>
                 <span className="footer__links">
                     <a href={LINKS.instagram} target="_blank" rel="noreferrer">

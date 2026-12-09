@@ -2,7 +2,7 @@
 
 > Site **one-page scroll** : navigation par ancres + scrollspy, bilingue FR / EN.
 > Depuis novembre 2026, le site est **la version web de l'EPK 2027** : mêmes couleurs, mêmes photos, même contenu, même ton.
-> Dernière mise à jour : 2026-11-26.
+> Dernière mise à jour : 2026-12-09.
 
 ## Structure de la page
 
@@ -12,14 +12,15 @@ Quand les retours du groupe sur le site et l'EPK divergent, les retours sur le s
 
 | Section (ancre) | Contenu (page de l'EPK) |
 |---|---|
-| **Accueil** (`#accueil`) | photo du mur rayé (couverture EPK) · « Jazz prog — Nantes » · accroche · badge « Premier EP — début 2027 » · CTA « Faire jouer UNSQWARE » + « Voir la Totem Live Session » · liens réseaux |
-| **Le groupe** (`#groupe`) | « Un carré qui se déforme » · bio (3 premiers paragraphes) · photo de groupe légendée (de gauche à droite : Fabien, Victor, Charles, Florian) · encadré des influences — EPK p. 2-3 |
-| **Sorties** (`#sorties`) | lecteur **Totem Live Session** + texte + 2 titres · encadré « Premier EP » · encadré **Evoli** + Spotify / Deezer / YouTube — EPK p. 5 |
+| **Accueil** (`#accueil`) | photo du mur rayé (couverture EPK) · « Jazz prog — Nantes » · accroche · badge « Premier EP — début 2027 » · CTA « Programmer UNSQWARE » + « Voir la Totem Live Session » · liens réseaux |
+| **Le groupe** (`#groupe`) | « Un carré qui se déforme » · bio (3 premiers paragraphes, sans la phrase d'accroche déjà dans l'en-tête) · photo de groupe légendée (de gauche à droite : Fabien, Victor, Charles, Florian) · encadré des influences — EPK p. 2-3 |
+| **Sorties** (`#sorties`) | lecteur **Totem Live Session** + texte + 2 titres · encadré « Premier EP » · encadré **Evoli** + Spotify / Deezer / Apple Music / Qobuz / Tidal / Amazon Music (noms cliquables) — EPK p. 5 |
 | **Agenda** (`#agenda`) | 3 photos de jeu (basse en studio, guitare sur scène, trio en concert) · **À venir** (agenda Google ; sans date, une phrase d'attente) · **Passé — 2026** (titre « 2026 ») — EPK p. 6 |
 | **Réseaux** (`#reseaux`) | Instagram, YouTube, Facebook |
-| **Nous contacter** (`#contact`) | photo devant la fresque bleue · « Faire jouer UNSQWARE » · email (copiable) · formats de set · presse · téléchargement de l'EPK — EPK p. 7 |
+| **Nous contacter** (`#contact`) | photo devant la fresque bleue · « Programmer UNSQWARE » · email (copiable) · booking accompagné par Kultur Booking (lien vers sa page) · formats de set · presse · téléchargement de l'EPK — EPK p. 7 |
 
 Le titre de l'onglet est **« UNSQWARE - Jazz Prog »** (FR et EN). Le favicon est le logo complet « unsqware JAZZ. PROG. », noir sur fond blanc.
+Sur le site, le logo apparaît en version claire (traits blanc cassé, bandeau « JAZZ. PROG. » ocre) : recadré sur « unsqware » dans la barre du haut (`public/images/logo-unsqware-clair-barre.png`), complet dans le pied de page (`public/images/logo-unsqware-clair.png`).
 
 ## Où modifier quoi (sans compétences techniques)
 
@@ -63,7 +64,7 @@ Points clés : formé à Nantes en 2022 · session Batiskaf en 2024 (titre **Evo
 
 ## Influences
 
-Aaron Parks, The Cinematic Orchestra, Avishai Cohen, Julien Lourau, Gogo Penguin, Snarky Puppy, Nate Smith, Ryo Miyachi, Foehn Trio
+Aaron Parks, The Cinematic Orchestra, Avishai Cohen, Julien Lourau, Gogo Penguin, Snarky Puppy, Nate Smith, Ryo Miyachi, Foehn Trio — chaque nom est un lien (site officiel, sinon Bandcamp ou Wikipédia), modifiable dans `src/data/groupe.ts`.
 
 ## Parcours (EPK uniquement, retiré du site)
 
@@ -95,12 +96,17 @@ Les 11 dates passées de 2026 sont dans `src/data/agenda.ts` ; la date à venir 
 | SoundCloud (plus affiché sur le site) | https://soundcloud.com/unsqware-musique |
 | Spotify | https://open.spotify.com/artist/1gAWrCVQilgg6uzjN1CmMw |
 | Deezer | https://www.deezer.com/fr/artist/291754311 |
+| Apple Music | https://music.apple.com/fr/artist/unsqware/1782342159 |
+| Qobuz | https://www.qobuz.com/fr-fr/interpreter/unsqware/24775224 |
+| Tidal | https://tidal.com/artist/52158403 |
+| Amazon Music | https://music.amazon.com/albums/B0DP7RY9G6 (album Evoli, page artiste à récupérer) |
+| Bandcamp | pas de page (à voir avec iMusician) |
 | Linktree | https://linktr.ee/unsqware |
 
 ## Contact
 
 - **Email** : unsqwaremusique@gmail.com
-- **Formats** : set de 30 min (tremplin) · 45 min à 1 h · 2 × 45 min — fiche technique et plan de scène sur demande
+- **Formats** : set de 45 min à 1 h, ou 2 × 45 min — fiche technique et plan de scène sur demande (le tremplin n'est plus mentionné)
 - **Dossier de presse** : `public/UNSQWARE-EPK-2027.pdf` (téléchargeable depuis la section Contact)
 - Les téléphones de Florian et Charles, le site et les réseaux figurent dans le contact de l'EPK, mais le site ne garde que l'email (retour du groupe)
 

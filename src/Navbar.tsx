@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { MorphingSquare } from './components/MorphingSquare';
 import type { Lang } from './i18n';
 import { LanguagePreference } from './services/LanguagePreference';
 
@@ -86,8 +85,7 @@ export function Navbar() {
             <nav className="nav__inner container" aria-label={t('nav.main')}>
                 {/* biome-ignore lint/a11y/useValidAnchor: in-page navigation to the hero section */}
                 <a href="#accueil" className="logo" onClick={close}>
-                    <MorphingSquare />
-                    <span className="logo__word">UNSQWARE</span>
+                    <img src="/images/logo-unsqware-clair-barre.png" alt="UNSQWARE" width={511} height={199} />
                 </a>
 
                 <div className={open ? 'nav__links is-open' : 'nav__links'}>

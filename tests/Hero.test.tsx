@@ -11,7 +11,7 @@ describe('Hero', () => {
 
         expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('UNSQWARE');
         expect(screen.getByText('Premier EP — début 2027')).toBeDefined();
-        expect(screen.getByRole('link', { name: /Faire jouer UNSQWARE/ }).getAttribute('href')).toBe('#contact');
+        expect(screen.getByRole('link', { name: /Programmer UNSQWARE/ }).getAttribute('href')).toBe('#contact');
         expect(screen.getByRole('link', { name: /Voir la Totem Live Session/ }).getAttribute('href')).toBe('#sorties');
     });
 

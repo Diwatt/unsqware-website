@@ -13,6 +13,12 @@ describe('About', () => {
         expect(screen.queryByText(/2021/)).toBeNull();
     });
 
+    it('does not repeat the hero hook line', async () => {
+        await renderFr(<About />);
+
+        expect(screen.queryByText(/À la croisée du jazz moderne/)).toBeNull();
+    });
+
     it('captions the group photo with the musicians from left to right', async () => {
         await renderFr(<About />);
 
@@ -31,6 +37,17 @@ describe('About', () => {
 
         const box = document.querySelector('.band-photo + .influences');
         expect(box?.textContent).toContain('Aaron Parks / The Cinematic Orchestra / Avishai Cohen');
+    });
+
+    it('links each influence to a page where listeners can discover the artist', async () => {
+        await renderFr(<About />);
+
+        const links = [...document.querySelectorAll('.influences a')];
+        expect(links).toHaveLength(9);
+        expect(screen.getByRole('link', { name: 'Avishai Cohen' }).getAttribute('href')).toBe(
+            'https://avishaicohen.com',
+        );
+        expect(links.every((a) => a.getAttribute('target') === '_blank')).toBe(true);
     });
 
     it("shows each musician's role in English on the English page", async () => {

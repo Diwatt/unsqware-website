@@ -38,13 +38,23 @@ describe('Music', () => {
         expect(screen.getByText(/Ezurlie Magic Studio/)).toBeDefined();
     });
 
-    it('presents Evoli and where to listen, without SoundCloud', async () => {
+    it('presents Evoli and where to listen, without YouTube nor SoundCloud', async () => {
         await renderFr(<Music />);
 
         expect(screen.getByRole('heading', { name: 'Evoli' })).toBeDefined();
-        const artistPages = screen.getAllByRole('link', { name: 'Page artiste' }).map((a) => a.getAttribute('href'));
-        expect(artistPages).toStrictEqual([LINKS.spotify, LINKS.deezer]);
-        expect(screen.getByRole('link', { name: '@unsqware' }).getAttribute('href')).toBe(LINKS.youtube);
+        const platforms = [...document.querySelectorAll('.platforms a')].map((a) => a.getAttribute('href'));
+        expect(platforms).toStrictEqual([
+            LINKS.spotify,
+            LINKS.deezer,
+            LINKS.appleMusic,
+            LINKS.qobuz,
+            LINKS.tidal,
+            LINKS.amazonMusic,
+        ]);
+        expect(screen.getByText('Écouter Evoli sur')).toBeDefined();
+        expect(screen.queryByText('Page artiste')).toBeNull();
+        // YouTube already appears across the page: it is no longer a listening platform here.
+        expect(document.querySelector(`.platforms a[href="${LINKS.youtube}"]`)).toBeNull();
         expect(screen.queryByText(/SoundCloud/)).toBeNull();
     });
 });

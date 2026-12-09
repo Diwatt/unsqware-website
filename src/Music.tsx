@@ -12,9 +12,12 @@ const TRACKS = [
 export function Music() {
     const { t } = useTranslation();
     const platforms = [
-        { href: LINKS.spotify, label: 'Spotify', value: t('music.artistPage') },
-        { href: LINKS.deezer, label: 'Deezer', value: t('music.artistPage') },
-        { href: LINKS.youtube, label: 'YouTube', value: '@unsqware' },
+        { href: LINKS.spotify, label: 'Spotify' },
+        { href: LINKS.deezer, label: 'Deezer' },
+        { href: LINKS.appleMusic, label: 'Apple Music' },
+        { href: LINKS.qobuz, label: 'Qobuz' },
+        { href: LINKS.tidal, label: 'Tidal' },
+        { href: LINKS.amazonMusic, label: 'Amazon Music' },
     ];
 
     return (
@@ -61,12 +64,12 @@ export function Music() {
                         <h3 className="card__title">Evoli</h3>
                         <p>{t('music.evoliText')}</p>
                     </div>
+                    <span className="mono-label music__listen">{t('music.listen')}</span>
                     <ul className="platforms">
                         {platforms.map((p) => (
                             <li key={p.label}>
-                                <span className="mono-label">{p.label}</span>
                                 <a href={p.href} target="_blank" rel="noreferrer">
-                                    {p.value}
+                                    {p.label} <span aria-hidden="true">↗</span>
                                 </a>
                             </li>
                         ))}

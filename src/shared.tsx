@@ -14,6 +14,12 @@ export const LINKS = {
     facebook: 'https://www.facebook.com/unsqwaremusique',
     spotify: 'https://open.spotify.com/artist/1gAWrCVQilgg6uzjN1CmMw',
     deezer: 'https://www.deezer.com/fr/artist/291754311',
+    appleMusic: 'https://music.apple.com/fr/artist/unsqware/1782342159',
+    qobuz: 'https://www.qobuz.com/fr-fr/interpreter/unsqware/24775224',
+    tidal: 'https://tidal.com/artist/52158403',
+    // Amazon blocks automated reads: this is the Evoli album, not the artist page.
+    amazonMusic: 'https://music.amazon.com/albums/B0DP7RY9G6',
+    kulturBooking: 'https://kulturstudio.fr/kultur-booking/',
 };
 
 export function mailto(subject?: string): string {

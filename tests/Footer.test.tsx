@@ -20,4 +20,11 @@ describe('Footer', () => {
         }
         expect(screen.queryByRole('link', { name: 'SoundCloud' })).toBeNull();
     });
+
+    it("shows the band's full logo in its light version", async () => {
+        await renderFr(<Footer />);
+
+        const logo = screen.getByRole('img', { name: 'UNSQWARE — Jazz. Prog.' });
+        expect(logo.getAttribute('src')).toBe('/images/logo-unsqware-clair.png');
+    });
 });

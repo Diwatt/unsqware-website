@@ -78,27 +78,37 @@
     }
 }
 
-// Plateformes en liste « nom → lien », comme dans l'EPK.
+// Plateformes d'écoute : le nom de chaque plateforme est le lien, en grille compacte.
+.music__listen {
+    display: block;
+    margin: 24px 0 12px;
+    color: var(--muted);
+}
+
 .platforms {
-    li {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 8px;
+
+    a {
         display: flex;
         justify-content: space-between;
         align-items: baseline;
-        gap: 16px;
-        padding: 14px 0;
-        border-bottom: 1px solid var(--line);
+        gap: 8px;
+        padding: 12px 14px;
+        border: 1px solid var(--line-2);
+        color: var(--fg);
+        font-size: 15px;
+        text-decoration: none;
+        transition: border-color 0.2s, color 0.2s;
 
-        .mono-label {
-            color: var(--muted);
+        span {
+            color: var(--accent);
         }
 
-        a {
+        &:hover {
+            border-color: var(--accent);
             color: var(--accent);
-            text-decoration: none;
-
-            &:hover {
-                text-decoration: underline;
-            }
         }
     }
 }

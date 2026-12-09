@@ -2,7 +2,7 @@ import { fireEvent, screen } from '@testing-library/react';
 import copy from 'copy-to-clipboard';
 import { describe, expect, it, vi } from 'vitest';
 import { Contact } from '../src/Contact';
-import { EMAIL } from '../src/shared';
+import { EMAIL, LINKS } from '../src/shared';
 import { renderFr } from './helpers';
 
 // The real library needs a working clipboard/execCommand; the component
@@ -13,7 +13,7 @@ describe('Contact', () => {
     it('renders the booking call, the clickable email address and the press link', async () => {
         await renderFr(<Contact />);
 
-        expect(screen.getByRole('heading', { name: 'Faire jouer UNSQWARE' })).toBeDefined();
+        expect(screen.getByRole('heading', { name: 'Programmer UNSQWARE' })).toBeDefined();
         expect(screen.queryByText(/répond lui-même/)).toBeNull();
         const email = screen.getByRole('link', { name: EMAIL });
         expect(email.getAttribute('href')).toBe(`mailto:${EMAIL}`);
@@ -21,6 +21,20 @@ describe('Contact', () => {
             `mailto:${EMAIL}?subject=${encodeURIComponent('Presse UNSQWARE')}`,
         );
         expect(screen.queryByText(/Proposer une date/)).toBeNull();
+    });
+
+    it('mentions the Kultur Booking support with a link to its page', async () => {
+        await renderFr(<Contact />);
+
+        const partner = screen.getByRole('link', { name: 'Accompagné par Kultur Booking ↗' });
+        expect(partner.getAttribute('href')).toBe(LINKS.kulturBooking);
+    });
+
+    it('frames the press link around passes and invitations, not interview requests', async () => {
+        await renderFr(<Contact />);
+
+        expect(screen.getByText('Accréditation & invitation presse →')).toBeDefined();
+        expect(screen.queryByText(/Demander une interview/)).toBeNull();
     });
 
     it('offers the EPK 2027 for download', async () => {
@@ -31,13 +45,14 @@ describe('Contact', () => {
         expect(kit.hasAttribute('download')).toBe(true);
     });
 
-    it('keeps the email as the only contact row, next to the set formats', async () => {
+    it('keeps the email and the booking partner as the only contact rows, next to the set formats', async () => {
         await renderFr(<Contact />);
 
-        expect(document.querySelectorAll('.contact__rows li')).toHaveLength(1);
+        expect(document.querySelectorAll('.contact__rows li')).toHaveLength(2);
         expect(screen.queryByRole('link', { name: 'unsqwa.re' })).toBeNull();
         expect(screen.queryByRole('link', { name: 'unsqwaremusique' })).toBeNull();
-        expect(screen.getByText(/Set de 30 min \(tremplin\)/)).toBeDefined();
+        expect(screen.getByText(/Set de 45 min à 1 h, ou 2 × 45 min/)).toBeDefined();
+        expect(screen.queryByText(/tremplin/)).toBeNull();
     });
 
     it('opens with the group photo in front of the blue mural', async () => {
@@ -68,6 +83,7 @@ describe('Contact', () => {
         await screen.findByText("Copier l'adresse");
         expect(screen.queryByText('Adresse copiée ✓')).toBeNull();
     });
+
     it('is tagged like the navigation link', async () => {
         await renderFr(<Contact />);
 

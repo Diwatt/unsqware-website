@@ -22,7 +22,7 @@
     "band": {
         "tag": "The band",
         "title": "A square that bends",
-        "intro": "At the crossroads of modern jazz, rock and progressive music, UNSQWARE shapes a distinctive instrumental world where electric textures meet organic grooves and soaring improvisations. Formed in Nantes in 2022, the quartet explores contrasts, plays with tension and dynamics, and builds music that is as immersive as it is unpredictable.",
+        "intro": "Formed in Nantes in 2022, the quartet explores contrasts, plays with tension and dynamics, and builds music that is as immersive as it is unpredictable.",
         "p1": "Driven by solid musical experience and a shared urge to push boundaries, the band has developed a sound that is powerful, subtle and cinematic all at once. In the vein of Aaron Parks, Snarky Puppy and The Cinematic Orchestra, UNSQWARE moves between finely crafted compositions, incisive rhythms and free-flowing passages. Each piece opens a new space for exploration, where writing and improvisation intertwine to make room for the unexpected.",
         "p2": "The project began when Florian Roy (bass, double bass) and Charles Demay (drums) came together around a shared wish: to create original music rooted in an open, borderless contemporary jazz. Fabien Maurin (guitar), trained at CIM in Paris, then broadened the band's sound with a new melodic dimension and wider arranging possibilities. Victor Pavel (piano, keys) finally completed the quartet, giving this musical identity its full scope.",
         "photoAlt": "The four members of UNSQWARE in front of a graffiti wall: Fabien Maurin, Victor Pavel, Charles Demay and Florian Roy",
@@ -46,7 +46,7 @@
         "epText": "Recorded with Franck Martin in Rennes (Ezurlie Magic Studio, producer of Namas).",
         "evoliKicker": "Studio · Batiskaf, 2024",
         "evoliText": "A balance between the rigour of jazz and the raw power of a rock aesthetic. Available on all platforms.",
-        "artistPage": "Artist page"
+        "listen": "Listen to Evoli on"
     },
     "live": {
         "tag": "Shows",
@@ -68,10 +68,12 @@
         "copy": "Copy address",
         "copied": "Address copied ✓",
         "email": "Email",
+        "booking": "Booking",
+        "bookingPartner": "With Kultur Booking ↗",
         "formatsTitle": "Formats",
-        "formatsText": "30-min set (showcase) · 45 min to 1 h · 2 × 45 min. Tech rider and stage plot on request.",
+        "formatsText": "45-minute to 1-hour set, or 2 × 45 min. Tech rider and stage plot on request.",
         "press": "Press & media",
-        "interview": "Request an interview →",
+        "pressRequest": "Press passes & guest list →",
         "kit": "Press kit · EPK 2027",
         "download": "Download the EPK ↓",
         "pressSubject": "UNSQWARE press"

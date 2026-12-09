@@ -32,21 +32,30 @@ export function About() {
                     loading="lazy"
                 />
                 <figcaption>
-                    <ul className="band-photo__members">
+                    <ol className="band-photo__members">
                         {members.map((m) => (
                             <li key={m.name}>
                                 <span className="band-photo__name">{m.name}</span>
                                 <span className="band-photo__role">{isEnglish ? m.roleEn : m.roleFr}</span>
                             </li>
                         ))}
-                    </ul>
+                    </ol>
                     <span className="mono-label band-photo__order">{t('band.leftToRight')}</span>
                 </figcaption>
             </figure>
 
             <div className="influences">
                 <span className="mono-label">{t('band.influences')}</span>
-                <p>{influences.join(' / ')}</p>
+                <p>
+                    {influences.map((influence, index) => (
+                        <span key={influence.name}>
+                            {index > 0 && ' / '}
+                            <a href={influence.url} target="_blank" rel="noreferrer">
+                                {influence.name}
+                            </a>
+                        </span>
+                    ))}
+                </p>
             </div>
         </section>
     );

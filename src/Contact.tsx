@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { contactPhoto } from './data/photos';
 import { CopyFeedbackController } from './services/CopyFeedbackController';
-import { EMAIL, mailto, SectionTag } from './shared';
+import { EMAIL, LINKS, mailto, SectionTag } from './shared';
 
 // Page 6 of the EPK: the booking call, the email address, the set formats and the press kit download.
 export function Contact() {
@@ -48,6 +48,12 @@ export function Contact() {
                                 </button>
                             </span>
                         </li>
+                        <li>
+                            <span className="mono-label">{t('contact.booking')}</span>
+                            <a href={LINKS.kulturBooking} target="_blank" rel="noreferrer">
+                                {t('contact.bookingPartner')}
+                            </a>
+                        </li>
                     </ul>
 
                     <div className="card contact__formats">
@@ -59,7 +65,7 @@ export function Contact() {
                 <div className="contact__links">
                     <a href={mailto(t('contact.pressSubject'))}>
                         <span className="mono-label">{t('contact.press')}</span>
-                        <span className="contact__link-title">{t('contact.interview')}</span>
+                        <span className="contact__link-title">{t('contact.pressRequest')}</span>
                     </a>
                     <a href="/UNSQWARE-EPK-2027.pdf" download target="_blank" rel="noopener noreferrer">
                         <span className="mono-label">{t('contact.kit')}</span>

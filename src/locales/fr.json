@@ -14,7 +14,7 @@
         "kicker": "Jazz prog — Nantes",
         "ep": "Premier EP — début 2027",
         "lede": "À la croisée du jazz moderne, du rock et de la musique progressive, UNSQWARE façonne un univers instrumental singulier mêlant textures électriques, grooves organiques et envolées improvisées.",
-        "ctaContact": "Faire jouer UNSQWARE",
+        "ctaContact": "Programmer UNSQWARE",
         "ctaTotem": "Voir la Totem Live Session",
         "follow": "Suivez-nous",
         "photoAlt": "Les quatre musiciens d'UNSQWARE devant un mur peint de rayures noires et blanches"
@@ -22,7 +22,7 @@
     "band": {
         "tag": "Le groupe",
         "title": "Un carré qui se déforme",
-        "intro": "À la croisée du jazz moderne, du rock et des musiques progressives, UNSQWARE façonne un univers instrumental singulier, où les textures électriques côtoient les grooves organiques et les envolées improvisées. Formé à Nantes en 2022, ce quartet explore les contrastes, joue avec les tensions et les dynamiques, et construit une musique aussi immersive qu'imprévisible.",
+        "intro": "Formé à Nantes en 2022, ce quartet explore les contrastes, joue avec les tensions et les dynamiques, et construit une musique aussi immersive qu'imprévisible.",
         "p1": "Porté par une solide expérience musicale et une même envie de repousser les frontières, le groupe développe un son à la fois puissant, subtil et cinématographique. Dans la lignée d'Aaron Parks, Snarky Puppy ou The Cinematic Orchestra, UNSQWARE navigue entre compositions ciselées, rythmiques incisives et échappées libres. Chaque morceau ouvre un nouvel espace d'exploration, où l'écriture et l'improvisation s'entremêlent pour laisser place à l'inattendu.",
         "p2": "À l'origine du projet, la rencontre de Florian Roy (basse, contrebasse) et Charles Demay (batterie), réunis autour d'une envie commune : créer une musique originale, nourrie par un jazz contemporain ouvert et sans frontières. L'arrivée de Fabien Maurin (guitare), formé au CIM à Paris, vient enrichir le paysage sonore du groupe, en apportant une nouvelle dimension mélodique et des possibilités d'arrangements élargies. L'intégration de Victor Pavel (piano, claviers) vient finalement compléter le quartet et donner toute son ampleur à cette identité musicale.",
         "photoAlt": "Les quatre musiciens d'UNSQWARE devant un mur de graffitis : Fabien Maurin, Victor Pavel, Charles Demay et Florian Roy",
@@ -46,7 +46,7 @@
         "epText": "Enregistrement avec Franck Martin à Rennes (Ezurlie Magic Studio, producteur de Namas).",
         "evoliKicker": "Studio · Batiskaf, 2024",
         "evoliText": "Un équilibre entre la rigueur du jazz et la puissance brute d'une esthétique rock. Disponible sur toutes les plateformes.",
-        "artistPage": "Page artiste"
+        "listen": "Écouter Evoli sur"
     },
     "live": {
         "tag": "Agenda",
@@ -63,15 +63,17 @@
     },
     "contact": {
         "tag": "Nous contacter",
-        "title": "Faire jouer UNSQWARE",
+        "title": "Programmer UNSQWARE",
         "text": "Concert, festival, presse : écrivez-nous.",
         "copy": "Copier l'adresse",
         "copied": "Adresse copiée ✓",
         "email": "Email",
+        "booking": "Booking",
+        "bookingPartner": "Accompagné par Kultur Booking ↗",
         "formatsTitle": "Formats",
-        "formatsText": "Set de 30 min (tremplin) · 45 min à 1 h · 2 × 45 min. Fiche technique et plan de scène sur demande.",
+        "formatsText": "Set de 45 min à 1 h, ou 2 × 45 min. Fiche technique et plan de scène sur demande.",
         "press": "Presse & médias",
-        "interview": "Demander une interview →",
+        "pressRequest": "Accréditation & invitation presse →",
         "kit": "Dossier de presse · EPK 2027",
         "download": "Télécharger l'EPK ↓",
         "pressSubject": "Presse UNSQWARE"

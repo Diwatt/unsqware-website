@@ -16,6 +16,15 @@
         color: var(--muted);
     }
 
+    // Logo complet du groupe, version claire avec le bandeau « JAZZ. PROG. » en ocre.
+    &__logo {
+        flex-basis: 100%;
+        width: 160px;
+        max-width: 160px;
+        height: auto;
+        margin-bottom: 8px;
+    }
+
     &__links {
         display: flex;
         flex-wrap: wrap;

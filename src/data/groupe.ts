@@ -19,16 +19,17 @@ export const members = [
 ];
 
 // ── The influences ─────────────────────────────────────────────────
-//  Displayed separated by "/". One entry per line, in quotes,
-//  with a trailing comma (except after the last one).
+//  Displayed separated by "/", each name links to a page to discover the artist.
+//    name : the artist's name, as displayed
+//    url  : official website, else Bandcamp or Wikipedia
 export const influences = [
-    'Aaron Parks',
-    'The Cinematic Orchestra',
-    'Avishai Cohen',
-    'Julien Lourau',
-    'Gogo Penguin',
-    'Snarky Puppy',
-    'Nate Smith',
-    'Ryo Miyachi',
-    'Foehn Trio',
+    { name: 'Aaron Parks', url: 'https://en.wikipedia.org/wiki/Aaron_Parks' },
+    { name: 'The Cinematic Orchestra', url: 'https://cinematicorchestra.com' },
+    { name: 'Avishai Cohen', url: 'https://avishaicohen.com' },
+    { name: 'Julien Lourau', url: 'https://fr.wikipedia.org/wiki/Julien_Lourau' },
+    { name: 'Gogo Penguin', url: 'https://gogopenguin.co.uk' },
+    { name: 'Snarky Puppy', url: 'https://snarkypuppy.com' },
+    { name: 'Nate Smith', url: 'https://www.natesmithdrums.com' },
+    { name: 'Ryo Miyachi', url: 'https://ryomiyachi.com' },
+    { name: 'Foehn Trio', url: 'https://foehntrio.bandcamp.com' },
 ];
