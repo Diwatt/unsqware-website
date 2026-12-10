@@ -37,7 +37,9 @@
         padding-top: 48px;
     }
 
+    // Centré face à la photo (plus haute que le texte) : le vide ne s'accumule plus au-dessus de l'accroche.
     &__text {
+        align-self: center;
         flex: 1 1 420px;
         min-width: 0;
         display: flex;
