@@ -1,13 +1,13 @@
 // ——— Haut de page ———
 .hero {
-    padding-top: 56px;
+    padding-top: 24px;
 
     &__meta {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         gap: 8px 24px;
-        padding-bottom: 32px;
+        padding-bottom: 20px;
         border-bottom: 1px solid var(--line);
         font-family: var(--font-mono);
         font-size: 13px;
@@ -21,7 +21,10 @@
     }
 
     // Même badge ocre de biais que la couverture de l'EPK.
+    // Au-dessus de la photo, qui remonte jusqu'à lui.
     &__ep {
+        position: relative;
+        z-index: 2;
         padding: 8px 14px 7px;
         background: var(--accent-fill);
         color: var(--bg);
@@ -37,9 +40,7 @@
         padding-top: 48px;
     }
 
-    // Centré face à la photo (plus haute que le texte) : le vide ne s'accumule plus au-dessus de l'accroche.
     &__text {
-        align-self: center;
         flex: 1 1 420px;
         min-width: 0;
         display: flex;
@@ -94,7 +95,7 @@
         min-width: 0;
         max-width: 520px;
         position: relative;
-        margin-top: -88px;
+        margin-top: -40px;
 
         // Photo portrait (couverture de l'EPK) : visages vers 40 % de la hauteur.
         img {
@@ -128,6 +129,47 @@
 
         span {
             color: var(--accent);
+        }
+    }
+
+    // Grand écran : texte et titre empilés à gauche, la photo occupe toute la hauteur à droite.
+    @media (min-width: 901px) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 470px);
+        grid-template-rows: auto minmax(28px, 1fr) auto auto;
+        grid-template-areas:
+            'meta meta'
+            '. photo'
+            'text photo'
+            'title photo';
+        column-gap: 48px;
+
+        &__meta {
+            grid-area: meta;
+        }
+
+        // La rangée s'efface : texte et photo deviennent des cellules de la grille.
+        &__row {
+            display: contents;
+        }
+
+        &__text {
+            grid-area: text;
+            padding-bottom: 0;
+        }
+
+        &__photo {
+            grid-area: photo;
+            align-self: end;
+        }
+
+        // Le titre reste sur une ligne et déborde sur la photo, au-dessus d'elle.
+        &__title {
+            grid-area: title;
+            z-index: 1;
+            margin-top: 20px;
+            margin-bottom: -0.06em;
+            white-space: nowrap;
         }
     }
 

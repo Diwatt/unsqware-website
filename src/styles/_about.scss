@@ -33,7 +33,7 @@
 
 // Photo de groupe légendée, comme la page 2 de l'EPK : un nom sous chaque musicien.
 .band-photo {
-    margin: 72px 0 0;
+    margin: 48px 0 0;
 
     img {
         width: 100%;
@@ -124,7 +124,7 @@
 
 // Encadré des influences (page 3 de l'EPK), sous la photo de groupe.
 .influences {
-    margin-top: 56px;
+    margin-top: 40px;
     padding: 24px 28px;
     max-width: 760px;
     background: var(--bg-2);
