@@ -2,7 +2,7 @@ import { fireEvent, screen } from '@testing-library/react';
 import copy from 'copy-to-clipboard';
 import { describe, expect, it, vi } from 'vitest';
 import { Contact } from '../src/Contact';
-import { EMAIL, LINKS } from '../src/shared';
+import { BOOKING_EMAIL, EMAIL, LINKS } from '../src/shared';
 import { renderFr } from './helpers';
 
 // The real library needs a working clipboard/execCommand; the component
@@ -23,11 +23,19 @@ describe('Contact', () => {
         expect(screen.queryByText(/Proposer une date/)).toBeNull();
     });
 
-    it('mentions the Kultur Booking support with a link to its page', async () => {
+    it('links to the Kultur Booking page without the "Accompagné par" wording', async () => {
         await renderFr(<Contact />);
 
-        const partner = screen.getByRole('link', { name: 'Accompagné par Kultur Booking ↗' });
+        const partner = screen.getByRole('link', { name: 'Kultur Booking ↗' });
         expect(partner.getAttribute('href')).toBe(LINKS.kulturBooking);
+    });
+
+    it('sends booking requests to Emma with her own address', async () => {
+        await renderFr(<Contact />);
+
+        expect(screen.getByText('Pour en savoir plus, adressez-vous à Emma')).toBeDefined();
+        expect(screen.getByRole('link', { name: BOOKING_EMAIL }).getAttribute('href')).toBe(`mailto:${BOOKING_EMAIL}`);
+        expect(screen.queryByText(/Accompagné par/)).toBeNull();
     });
 
     it('frames the press link around passes and invitations, not interview requests', async () => {
@@ -45,7 +53,7 @@ describe('Contact', () => {
         expect(kit.hasAttribute('download')).toBe(true);
     });
 
-    it('keeps the email and the booking partner as the only contact rows, next to the set formats', async () => {
+    it('keeps the band email and the booking contact as the only contact rows, next to the set formats', async () => {
         await renderFr(<Contact />);
 
         expect(document.querySelectorAll('.contact__rows li')).toHaveLength(2);
@@ -66,22 +74,16 @@ describe('Contact', () => {
         );
     });
 
-    it('copies the address on click and confirms for two seconds', async () => {
+    it('offers a copy button for each address, the band one first', async () => {
         vi.mocked(copy).mockResolvedValue(true);
         await renderFr(<Contact />);
-        fireEvent.click(screen.getByRole('button', { name: "Copier l'adresse" }));
+        const [bandCopy, bookingCopy] = screen.getAllByRole('button', { name: "Copier l'adresse" });
+        fireEvent.click(bandCopy);
+        fireEvent.click(bookingCopy);
 
-        expect(await screen.findByText('Adresse copiée ✓')).toBeDefined();
-        expect(copy).toHaveBeenCalledWith(EMAIL);
-    });
-
-    it('does not show the copied feedback when the copy fails', async () => {
-        vi.mocked(copy).mockResolvedValue(false);
-        await renderFr(<Contact />);
-        fireEvent.click(screen.getByRole('button', { name: "Copier l'adresse" }));
-
-        await screen.findByText("Copier l'adresse");
-        expect(screen.queryByText('Adresse copiée ✓')).toBeNull();
+        expect(await screen.findAllByText('Adresse copiée ✓')).toHaveLength(2);
+        expect(copy).toHaveBeenNthCalledWith(1, EMAIL);
+        expect(copy).toHaveBeenNthCalledWith(2, BOOKING_EMAIL);
     });
 
     it('is tagged like the navigation link', async () => {

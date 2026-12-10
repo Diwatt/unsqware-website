@@ -29,7 +29,8 @@ export const totemPoster = '/images/studio-mds-salle-2.webp';
 export const playPhotos = [
     { photo: '/images/jeu-basse-studio.webp', alt: 'photos.playBass', focus: '30% 30%' },
     { photo: '/images/jeu-guitare-scene.webp', alt: 'photos.playGuitar', focus: '55% 35%' },
-    { photo: '/images/jeu-trio-scene.webp', alt: 'photos.playStage', focus: '50% 35%' },
+    // Anchored at the top: the three heads sit in the upper third, so they are never cut.
+    { photo: '/images/jeu-trio-scene.webp', alt: 'photos.playStage', focus: '40% 0%' },
 ] as const;
 
 // ── "Contact": the full-width photo at the top of the section ─────

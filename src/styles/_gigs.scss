@@ -5,7 +5,7 @@
     // Trois photos de jeu côte à côte au-dessus de l'agenda ; la photo verticale prend la colonne la plus étroite.
     &__photos {
         display: grid;
-        grid-template-columns: 1.2fr 0.8fr 1.5fr;
+        grid-template-columns: 1.1fr 0.7fr 1.7fr;
         gap: 4px;
         height: clamp(240px, 30vw, 440px);
 

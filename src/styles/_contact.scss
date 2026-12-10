@@ -88,6 +88,15 @@
         }
     }
 
+    // Phrase d'accroche au-dessus de l'adresse d'Emma, calées à droite comme les autres valeurs.
+    &__booking {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+        text-align: right;
+    }
+
     &__formats {
         flex: 1 1 300px;
         min-width: 0;

@@ -138,10 +138,10 @@
         grid-template-columns: minmax(0, 1fr) minmax(0, 470px);
         grid-template-rows: auto minmax(28px, 1fr) auto auto;
         grid-template-areas:
-            'meta meta'
-            '. photo'
-            'text photo'
-            'title photo';
+            "meta meta"
+            ". photo"
+            "text photo"
+            "title photo";
         column-gap: 48px;
 
         &__meta {

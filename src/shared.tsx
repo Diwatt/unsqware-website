@@ -7,6 +7,7 @@ import { SeededRandom } from './services/SeededRandom';
 import { WarpedShape } from './services/WarpedShape';
 
 export const EMAIL = 'unsqwaremusique@gmail.com';
+export const BOOKING_EMAIL = 'emma@kulturstudio.fr';
 
 export const LINKS = {
     instagram: 'https://www.instagram.com/unsqware',
